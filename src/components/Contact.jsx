@@ -71,9 +71,9 @@ const Contact = () => {
         templateId,
         {
           user_name: form.name,
-          my_name: "Jayant Potdar",
+          my_name: "Vedant Ghorpade",
           user_email: form.email,
-          my_email: "jayantpotdar2006@gmail.com",
+          my_email: "vedantghorpade50@gmail.com",
           user_message: form.message,
         },
         publicKey

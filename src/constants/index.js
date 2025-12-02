@@ -52,98 +52,98 @@ const services = [
 
 const achievements = [
   {
-    title: ["FreeCodeCamp"],
-    company_name: "freeCodeCamp",
+    title: ["Certifications"],
+    company_name: "CodeHelp",
     icon: fcc,
     iconBg: "#383E56",
     date: "May 2024",
-    points: ["Responsive Web Design", "JavaScript"],
+    points: ["MERN STACK BOOTCAMP", "DSA BOOTCAMP"],
     credential: [
-      "https://freecodecamp.org/certification/Jayant-1/responsive-web-design",
-      "https://freecodecamp.org/certification/Jayant-1/responsive-web-design",
+      "https://github.com/vedantghorpade1/certificate/blob/main/1723097691106-certificate%20(3).png",
+      "https://github.com/vedantghorpade1/certificate/blob/main/1723097691106-certificate%20(3).png",
     ],
   },
   {
-    title: ["HackerRank"],
-    company_name: "HackerRank",
+    title: ["LEETCODE"],
+    company_name: "leetcode",
     icon: hr,
     iconBg: "#E6DEDD",
-    date: "Apr 2025",
+    date: "Nov 2024",
     points: [
-      "Python (Basic) Certificate",
-      "SQL (Basic) Certificate",
-      "CSS (Basic) Certificate",
-      "Go (Basic) Certificate",
+      " Compatative Programing",
+      "LeetCode 50 Days Badge",
+      "LeetCode Weakly Challange Certification",
+     
     ],
     credential: [
-      "https://www.hackerrank.com/certificates/b011ba865ccf",
-      "https://www.hackerrank.com/certificates/633d92ea00fe",
-      "https://www.hackerrank.com/certificates/c9bfa3c0b9e7",
-      "https://www.hackerrank.com/certificates/b5ee5bc85229",
+      "https://leetcode.com/u/vedantghorpade50/",
+      "https://leetcode.com/medal/?showImg=0&id=8181527&isLevel=false",
+      "https://leetcode.com/u/vedantghorpade50/",
+ 
     ],
   },
   {
-    title: ["Certiport"],
-    company_name: "Certiport",
+    title: [" Virtual Internship"],
+    company_name: "NinjaByte Internship",
     icon: cp,
     iconBg: "#383E56",
-    date: "Apr 2025",
-    points: ["IT Specialist - HTML and CSS", "IT Specialist - Databases"],
+    date: "Apr 2024",
+    points: [" NinjaBytes Internship Certificate "],
     credential: [
-      "https://www.credly.com/badges/c59ff7d1-7af2-4dcb-8c57-d2bd6a6d1f44/linked_in_profile",
-      "https://www.credly.com/badges/61128af2-38bc-4299-b862-157ba2ca2edb/linked_in_profile",
+      "https://github.com/vedantghorpade1/NinjaBytes-Certifiacte/blob/main/internship.jpg",
+      
     ],
   },
   {
-    title: ["Coursera"],
-    company_name: "Coursera",
+    title: ["Paid Internship (10k)"],
+    company_name: "BackTick Labs",
     icon: coursera,
     iconBg: "#0056d2",
-    date: "Jul 2025",
-    points: ["IBM Full Stack Software Developer"],
-    credential: ["https://coursera.org/verify/professional-cert/8R7RY7URFI6O"],
+    date: "Oct-2025-Ongoing",
+    points: ["Full Stack Devloper At BackTick Labs"],
+    credential: ["https://github.com/vedantghorpade1/Back-Ticks-Offer/blob/main/Vedant_Offer_Letter.pdf"],
   },
 ];
 
 const testimonials = [
   {
     testimonial:
-      "I thought it was impossible to make a website as beautiful as our product, but Jayant proved me wrong.",
+      "Vedant transformed our platform with clean, scalable, and high-performance code. His work exceeded expectations.",
     name: "Sara Lee",
     designation: "CFO",
-    company: "Acme Co",
+    company: "Backtick Labs",
     image: "https://randomuser.me/api/portraits/women/4.jpg",
   },
   {
     testimonial:
-      "I've never met a web developer who truly cares about their clients' success like Jayant does.",
+      "Vedant is extremely reliable and truly cares about delivering impactful results. His full-stack expertise made a huge difference in our project.",
     name: "Chris Brown",
     designation: "COO",
-    company: "DEF Corp",
+    company: "NinjaBytes Tech Solutions",
     image: "https://randomuser.me/api/portraits/men/5.jpg",
   },
   {
     testimonial:
-      "Jayant boosted our website traffic by 50% through his smart optimization. We are Truly grateful!",
+      "Vedant optimized our system performance and improved efficiency across our workflows. His technical depth is impressive!",
     name: "Lisa Wang",
     designation: "CTO",
-    company: "456 Enterprises",
+    company: "Freelance Client",
     image: "https://randomuser.me/api/portraits/women/6.jpg",
   },
 ];
 
 const projects = [
   {
-    name: "Nova-Learn",
+    name: "The Pune Caters",
     description:
-      "NovaLearn is an AI-powered platform that creates personalized learning paths with interactive content and quizzes. Designed with a futuristic 3D UI, it makes learning immersive, efficient, and goal-driven. 🚀",
+     "A high-performance catering platform built using Next.js App Router and Bun. Features a secure booking backend, optimized routing, and a fully responsive UI.",
     tags: [
       {
         name: "node",
         color: "blue-text-gradient",
       },
       {
-        name: "spline",
+        name: "bun",
         color: "green-text-gradient",
       },
       {
@@ -151,42 +151,42 @@ const projects = [
         color: "pink-text-gradient",
       },
       {
-        name: "Flask",
+        name: "mongodb",
         color: "violet-text-gradient",
       },
       {
-        name: "sqlite3",
+        name: "nextjs",
         color: "orange-text-gradient",
       },
     ],
-    image: novalearn,
+    image:ponggame,
     source_code_link: "https://nova-learn-jayant.vercel.app/",
   },
   {
-    name: "Multiplayer Pong Game",
+    name: "AI Voice Agent Platform",
     description:
-      "Multiplayer Pong Game with three modes: Play with a friend online, play side-by-side on the same screen, or challenge an AI opponent. Fast, fun, and competitive — classic Pong with modern multiplayer options! 🕹️🔥",
+      "An enterprise-grade AI voice agent platform with real-time sentiment analysis, call logs, dashboards, and CRM sync capabilities.",
     tags: [
       {
-        name: "socket",
+        name: "nextjs",
         color: "blue-text-gradient",
       },
       {
-        name: "express",
+        name: "bun",
         color: "green-text-gradient",
       },
       {
-        name: "JavaScript",
+        name: "TypeScript",
         color: "pink-text-gradient",
       },
     ],
-    image: ponggame,
+    image:  novalearn ,
     source_code_link: "https://github.com/Jayant-1/Multiplayer_Pong_Game",
   },
   {
-    name: "3D Portfolio",
+    name: "Justice Support Now",
     description:
-      "A dynamic React JS portfolio with immersive 3D graphics and smooth animations for an engaging user experience. Includes interactive sections like About, Education, Projects, Connect, and Contact. 🎨💻",
+       "A legal-tech lead generation platform with automated case evaluation workflows and Google Ads tracking integration for ROI monitoring.",
     tags: [
       {
         name: "react",
@@ -201,17 +201,18 @@ const projects = [
         color: "pink-text-gradient",
       },
       {
-        name: "three.js",
+        name: "nextjs",
         color: "orange-text-gradient",
       },
       {
-        name: "spline",
+        name: "nodejs",
         color: "violet-text-gradient",
       },
     ],
     image: portfolio,
     source_code_link: "https://jayantpotdar.vercel.app/",
   },
+  
 ];
 
 const words = [

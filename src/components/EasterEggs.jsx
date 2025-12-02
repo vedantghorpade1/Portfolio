@@ -62,7 +62,7 @@ const EasterEggs = () => {
         );
       }, 800);
 
-      ["jayant", "Jayant", "JAYANT"].forEach((name) => {
+      ["Vedant", "Vedant", "Vedant"].forEach((name) => {
         if (Object.hasOwn(window, name)) return;
         Object.defineProperty(window, name, {
           get() {

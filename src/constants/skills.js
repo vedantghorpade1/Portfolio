@@ -24,6 +24,22 @@ export const SkillNames = {
   AWS: "aws",
   VIM: "vim",
   VERCEL: "vercel",
+
+  // --------------------------
+  // ONLY ADDED SKILLS BELOW
+  // --------------------------
+
+  CPP: "cpp",
+  BUN: "bun",
+  JWT: "jwt",
+  REDUX: "redux",
+  JEST: "jest",
+  RTL: "rtl",
+  GITHUB_ACTIONS: "github_actions",
+  CICD: "cicd",
+  GEMINI_API: "gemini_api",
+  SHADCN: "shadcn",
+  MEDIAPIPE: "mediapipe",
 };
 
 // Skill type (for reference)
@@ -245,5 +261,119 @@ export const SKILLS = {
       "A cloud platform for deploying frontend applications, especially optimized for Next.js.",
     color: "#6cc24a",
     icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg",
+  },
+
+  // ==================================================
+  // ONLY NEW SKILLS ADDED BELOW — NOTHING ABOVE CHANGED
+  // ==================================================
+
+  cpp: {
+    id: 25,
+    name: "cpp",
+    label: "C++",
+    shortDescription:
+      "A high-performance language widely used for DSA and system programming.",
+    color: "#00599C",
+    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg",
+  },
+
+  bun: {
+    id: 26,
+    name: "bun",
+    label: "Bun.js",
+    shortDescription:
+      "A fast JavaScript runtime and toolkit for backend and full-stack development.",
+    color: "#000000",
+    icon: "https://bun.sh/logo.svg",
+  },
+
+  jwt: {
+    id: 27,
+    name: "jwt",
+    label: "JWT",
+    shortDescription:
+      "A token-based authentication mechanism used in modern backend systems.",
+    color: "#D63AFF",
+    icon: "https://cdn-icons-png.flaticon.com/512/136/136525.png",
+  },
+
+  redux: {
+    id: 28,
+    name: "redux",
+    label: "Redux Toolkit",
+    shortDescription:
+      "A modern and efficient way to manage state in React applications.",
+    color: "#764abc",
+    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg",
+  },
+
+  jest: {
+    id: 29,
+    name: "jest",
+    label: "Jest",
+    shortDescription:
+      "A JavaScript testing framework designed to ensure correctness through tests.",
+    color: "#C21325",
+    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jest/jest-plain.svg",
+  },
+
+  rtl: {
+    id: 30,
+    name: "rtl",
+    label: "React Testing Library",
+    shortDescription:
+      "A library for testing React components focusing on user behavior.",
+    color: "#FF4154",
+    icon: "https://testing-library.com/img/octopus-128x128.png",
+  },
+
+  github_actions: {
+    id: 31,
+    name: "github_actions",
+    label: "GitHub Actions",
+    shortDescription:
+      "A CI/CD tool for automating builds, tests, and deployments.",
+    color: "#2088FF",
+    icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg",
+  },
+
+  cicd: {
+    id: 32,
+    name: "cicd",
+    label: "CI/CD",
+    shortDescription:
+      "Automated pipelines used for seamless integration, testing, and deployment.",
+    color: "#00A8E8",
+    icon: "https://cdn-icons-png.flaticon.com/512/906/906341.png",
+  },
+
+  gemini_api: {
+    id: 33,
+    name: "gemini_api",
+    label: "Gemini API",
+    shortDescription:
+      "Google’s next-gen AI API for multimodal tasks including text, vision, and reasoning.",
+    color: "#4285F4",
+    icon: "https://upload.wikimedia.org/wikipedia/commons/2/2f/Google_Gemini_logo.svg",
+  },
+
+  shadcn: {
+    id: 34,
+    name: "shadcn",
+    label: "shadcn/ui",
+    shortDescription:
+      "A customizable UI component library built on Radix UI and Tailwind CSS.",
+    color: "#ffffff",
+    icon: "https://ui.shadcn.com/favicon.ico",
+  },
+
+  mediapipe: {
+    id: 35,
+    name: "mediapipe",
+    label: "MediaPipe",
+    shortDescription:
+      "Google’s computer vision framework for pose detection and tracking.",
+    color: "#FF6D00",
+    icon: "https://avatars.githubusercontent.com/u/23436577?s=200&v=4",
   },
 };
