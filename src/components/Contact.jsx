@@ -1,4 +1,3 @@
-import emailjs from "@emailjs/browser";
 import { motion } from "framer-motion";
 import React, { useRef, useState } from "react";
 
@@ -34,9 +33,9 @@ const Contact = () => {
     });
   };
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
-    // Validate form fields
+
     if (!form.name.trim() || !form.email.trim() || !form.message.trim()) {
       soundEffects.playNotification();
       setToast({
@@ -46,64 +45,45 @@ const Contact = () => {
       });
       return;
     }
+
     setLoading(true);
 
-    // Check if EmailJS environment variables are configured
-    const serviceId = import.meta.env.VITE_APP_EMAILJS_SERVICE_ID;
-    const templateId = import.meta.env.VITE_APP_EMAILJS_TEMPLATE_ID;
-    const publicKey = import.meta.env.VITE_APP_EMAILJS_PUBLIC_KEY;
+    try {
+      const response = await fetch("/api/contact", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify(form),
+      });
 
-    if (!serviceId || !templateId || !publicKey) {
-      setLoading(false);
+      if (!response.ok) {
+        const data = await response.json().catch(() => ({}));
+        throw new Error(data.message || "Submission failed");
+      }
+
       soundEffects.playNotification();
       setToast({
         open: true,
-        message:
-          "EmailJS configuration is missing. Please check your environment variables.",
+        message: "Thank you for reaching out.",
+        type: "success",
+      });
+      setForm({
+        name: "",
+        email: "",
+        message: "",
+      });
+    } catch (error) {
+      console.error(error);
+      soundEffects.playNotification();
+      setToast({
+        open: true,
+        message: "Ahh, something went wrong. Please try again.",
         type: "error",
       });
-      return;
+    } finally {
+      setLoading(false);
     }
-
-    emailjs
-      .send(
-        serviceId,
-        templateId,
-        {
-          user_name: form.name,
-          my_name: "Vedant Ghorpade",
-          user_email: form.email,
-          my_email: "vedantghorpade50@gmail.com",
-          user_message: form.message,
-        },
-        publicKey
-      )
-      .then(
-        () => {
-          setLoading(false);
-          soundEffects.playNotification();
-          setToast({
-            open: true,
-            message: "Thank you. I will get back to you as soon as possible.",
-            type: "success",
-          });
-          setForm({
-            name: "",
-            email: "",
-            message: "",
-          });
-        },
-        (error) => {
-          setLoading(false);
-          console.error(error);
-          soundEffects.playNotification();
-          setToast({
-            open: true,
-            message: "Ahh, something went wrong. Please try again.",
-            type: "error",
-          });
-        }
-      );
   };
 
   return (
